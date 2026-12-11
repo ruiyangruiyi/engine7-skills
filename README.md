@@ -7,9 +7,8 @@ works with Claude Code and Engine7.
 ## Why
 
 AI assistants are only as useful as the skills you give them. These are
-the skills we actually use every day on our own assistant — genericized — stripped of internal references —
-and released under MIT so anyone can take them apart and
-make them better.
+the skills we actually use every day on our own assistant — cleaned up and
+released under MIT so anyone can take them apart and make them better.
 
 ## Skills (Batch 1)
 
@@ -26,7 +25,7 @@ More skills are being added gradually — watch the repo.
 Copy the skill folder into your agent's skills directory:
 
 - **Claude Code**: `~/.claude/skills/<name>/`
-- **Engine7**: place under your workspace skills path 
+- **Engine7**: place under your workspace skills path
 
 Most skills are zero-dependency. Two exceptions: `email` needs
 `npm install` inside its folder, and `screenshot-annotate` needs
