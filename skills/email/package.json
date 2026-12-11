@@ -1,0 +1,12 @@
+{
+  "name": "imap-email-skill",
+  "version": "2.0.0",
+  "description": "IMAP/SMTP email skill for AI agents. Credentials via .env or config file. Supports QQ Mail, 163/126/188 series, Gmail, Outlook.",
+  "license": "MIT",
+  "dependencies": {
+    "dotenv": "^16.6.1",
+    "imapflow": "^1.2.10",
+    "mailparser": "^3.9.3",
+    "nodemailer": "^7.0.13"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "name": "engine7-skills",
+  "generated": "2026-12-11",
+  "skills": [
+    {
+      "name": "email",
+      "description": "通过 IMAP/SMTP 收发邮件（QQ/163/126/188 系/Gmail/Outlook 通用）。凭证通过配置文件或 .env 提供。",
+      "version": "1.0.0",
+      "license": "MIT",
+      "path": "skills/email"
+    },
+    {
+      "name": "grade-homework",
+      "description": "用户发作业或试卷照片要求批改、对答案、判卷时使用。核心纪律：先自己读卷面作答（一发完整转写），不逐题上网搜；一条消息发完整答案清单；页眉姓名等小字不确定就不念；用户催促时立即收口只发答案。",
+      "version": "1.0.0",
+      "license": "MIT",
+      "path": "skills/grade-homework"
+    },
+    {
+      "name": "screenshot-annotate",
+      "description": "给用户发来的截图做圈注、红框、箭头、中文标签，标好输出标注后的图片文件。PIL 画图 + 视觉校准坐标，不猜位置。",
+      "version": "1.0.0",
+      "license": "MIT",
+      "path": "skills/screenshot-annotate"
+    }
+  ]
+}
