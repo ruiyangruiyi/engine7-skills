@@ -26,6 +26,10 @@ released under MIT so anyone can take them apart and make them better.
 | [drama-prompt](skills/drama-prompt/) | Turn a script into shootable shots with dense, film-grade Chinese video-generation prompts — five-layer coverage, self-check tables, and a quality gate script |
 | [creator-cover](skills/creator-cover/) | Blogger-style cover trio (neon oversized title + highlight block + person cutout) in 3 sizes, rendered from HTML via headless Chrome |
 
+Example covers rendered by creator-cover (neon title, highlight block, hook tag and a code shot — 3:4 shown; 16:9 and 1:1 in [skills/creator-cover/examples/](skills/creator-cover/examples/)):
+
+<p align="left"><img src="skills/creator-cover/examples/demo_cover_3x4.png" width="320" alt="creator-cover 3:4 example cover"></p>
+
 More skills are being added gradually — watch the repo.
 
 ## Install
