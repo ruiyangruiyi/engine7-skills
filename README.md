@@ -18,6 +18,14 @@ released under MIT so anyone can take them apart and make them better.
 | [grade-homework](skills/grade-homework/) | Grade a child's homework from a photo: read the answers, check them, return a structured report |
 | [email](skills/email/) | Read, search and send email over IMAP/SMTP |
 
+## Skills (Batch 2)
+
+| Skill | What it does |
+|---|---|
+| [content-creation-emotion](skills/content-creation-emotion/) | Decide if a content idea will actually move your audience before you make it — emotion is what drives traffic |
+| [drama-prompt](skills/drama-prompt/) | Turn a script into shootable shots with dense, film-grade Chinese video-generation prompts — five-layer coverage, self-check tables, and a quality gate script |
+| [creator-cover](skills/creator-cover/) | Blogger-style cover trio (neon oversized title + highlight block + person cutout) in 3 sizes, rendered from HTML via headless Chrome |
+
 More skills are being added gradually — watch the repo.
 
 ## Install
@@ -27,9 +35,17 @@ Copy the skill folder into your agent's skills directory:
 - **Claude Code**: `~/.claude/skills/<name>/`
 - **Engine7**: place under your workspace skills path
 
-Most skills are zero-dependency. Two exceptions: `email` needs
-`npm install` inside its folder, and `screenshot-annotate` needs
-`pip install pillow`.
+Most skills are zero-dependency. Exceptions: `email` needs
+`npm install` inside its folder, `screenshot-annotate` needs
+`pip install pillow`, and `creator-cover` needs headless
+Chrome/Chromium on PATH (plus optional `ffmpeg` and `rembg` —
+see its SKILL.md for the honest dependency list).
+Each skill's SKILL.md states its own dependencies too.
+
+**Permissions note**: some skills declare `allowed-tools: Bash(*)` (they
+run shell commands as part of their workflow — e.g. `drama-prompt` runs
+its quality-gate script). Review what a skill executes before granting it
+shell access in your agent.
 
 ## Format
 

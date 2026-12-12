@@ -22,6 +22,27 @@
       "version": "1.0.0",
       "license": "MIT",
       "path": "skills/screenshot-annotate"
+    },
+    {
+      "name": "content-creation-emotion",
+      "description": "Use when 选题/写文案/做图文/拍视频前——判断内容能不能引起用户情绪。流量密码=用户情绪，做内容的经典方法论。TRIGGER: 选题/写文案/做图文/拍视频/判断有没有流量/内容策划。",
+      "version": "1.0.0",
+      "license": "MIT",
+      "path": "skills/content-creation-emotion"
+    },
+    {
+      "name": "drama-prompt",
+      "description": "TRIGGER: 拆剧本/写分镜/视频提示词/镜头设计/剧情短片/真人短视频/口播剧情片/写 prompt 出片/意境镜头/细腻描写。把剧本拆成能拍的镜头，写出影视级五层覆盖的中文提示词（视频生成模型通用）。纲领四条（🔴第0条=先读 examples 再动笔）→ 杀手七技 → 细节库 → 落地参数 → 流程。",
+      "version": "1.0.0",
+      "license": "MIT",
+      "path": "skills/drama-prompt"
+    },
+    {
+      "name": "creator-cover",
+      "description": "TRIGGER: 封面/做封面/视频封面/抖音封面/小红书封面。博主风封面三件套：黑底荧光大字+引号高亮块+人物抠图。产出 3 尺寸 PNG。",
+      "version": "1.0.0",
+      "license": "MIT",
+      "path": "skills/creator-cover"
     }
   ]
 }
